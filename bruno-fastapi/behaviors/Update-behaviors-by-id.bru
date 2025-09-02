@@ -1,0 +1,17 @@
+meta {
+  name: Update-behaviors-by-id
+  type: http
+  seq: 3
+}
+
+patch {
+  url: {{baseurl}}/behaviors/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "JOan"
+  }
+}

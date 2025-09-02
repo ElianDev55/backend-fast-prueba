@@ -1,0 +1,11 @@
+meta {
+  name: simulate
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseurl}}/sensors/simulate/1
+  body: json
+  auth: inherit
+}

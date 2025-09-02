@@ -1,0 +1,11 @@
+meta {
+  name: Get-behaviors
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseurl}}/behaviors
+  body: json
+  auth: inherit
+}
